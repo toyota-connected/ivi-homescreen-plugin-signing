@@ -1,0 +1,15 @@
+build/
+build-*/
+.cache/
+.idea/
+.vscode/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.so.*
+*.sec
+*.pub
+!keys/*.pub
+compile_commands.json
+CMakeUserPresets.json
